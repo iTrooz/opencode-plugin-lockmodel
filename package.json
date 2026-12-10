@@ -1,0 +1,14 @@
+{
+  "name": "opencode-lockmodel",
+  "version": "0.1.0",
+  "type": "module",
+  "exports": {
+    ".": "./index.js"
+  },
+  "scripts": {
+    "test": "bun test index.test.js"
+  },
+  "dependencies": {
+    "effect": "4.1.0"
+  }
+}
